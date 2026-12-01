@@ -1,0 +1,12 @@
+name = "Synixe Pictures";
+picture = "logo_ca.paa";
+actionName = "GitHub";
+action = "https://github.com/SynixeContractors/Pictures";
+description = "Synixe Pictures provides inventory pictures for gear used by Synixe Contractors.";
+logo = "logo_ca.paa";
+logoOver = "logo_ca.paa";
+tooltip = "Synixe Pictures";
+tooltipOwned = "Synixe Pictures Owned";
+overview = "Synixe Pictures provides inventory pictures for gear used by Synixe Contractors.";
+author = "Synixe Contractors";
+overviewPicture = "logo_ca.paa";

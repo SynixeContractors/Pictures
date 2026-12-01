@@ -1,12 +1,7 @@
 name = "Synixe Pictures"
 prefix = "synixe_pictures"
-mainprefix = "x"
+mainprefix = "s"
 author = "Synixe Contractors"
-
-[files]
-include = [
-    "synixe_x64.dll",
-]
 
 [hemtt.launch.default]
 workshop = [
@@ -30,16 +25,10 @@ workshop = [
     "3302425224", # JCA MP5
 ]
 
-[hemtt.launch.mgp]
-extends = "default"
-workshop = [
-    "2871002081" # Mil Gear Pack - Simpel
-]
-
 [hemtt.launch.adt]
 extends = "default"
 workshop = [
-    "2369477168", # ADT
+    "3499977893", # ADT
 ]
 
 [hemtt.launch.sma]
