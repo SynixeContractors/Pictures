@@ -1,4 +1,3 @@
-#undef PICTURE
 #define PICTURE(BASE) \
     class BASE: H_Watchcap_blu_hsless { \
         picture = QPATHTOF(pictures\##BASE##.paa); \
@@ -32,3 +31,5 @@ PICTURE(H_Watchcap_red_hsless);
 PICTURE(H_Watchcap_wdl_hsless);
 PICTURE(H_Watchcap_wdlkhk_hsless);
 PICTURE(H_Watchcap_yellow_hsless);
+
+#undef PICTURE

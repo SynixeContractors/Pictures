@@ -1,4 +1,3 @@
-#undef PICTURE
 #define PICTURE(BASE) \
     class BASE: Uniform_Base { \
         picture = QPATHTOF(pictures\##BASE##.paa); \
@@ -43,3 +42,5 @@ PICTURE(eou_gorka_36);
 PICTURE(eou_gorka_37);
 PICTURE(eou_gorka_38);
 PICTURE(eou_gorka_39);
+
+#undef PICTURE

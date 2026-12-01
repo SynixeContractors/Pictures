@@ -1,4 +1,3 @@
-#undef PICTURE
 #define PICTURE(BASE) \
     class BASE: H_Booniehat_khk { \
         picture = QPATHTOF(pictures\##BASE##.paa); \
@@ -15,3 +14,5 @@ PICTURE(H_Booniehat_hunter);
 PICTURE(H_Booniehat_ldf);
 PICTURE(H_Booniehat_urban);
 PICTURE(H_Booniehat_woodland);
+
+#undef PICTURE
